@@ -1,0 +1,14 @@
+/home/kristof/Documents/csharp/1.hazi/bin/Debug/net7.0/1.hazi
+/home/kristof/Documents/csharp/1.hazi/bin/Debug/net7.0/1.hazi.deps.json
+/home/kristof/Documents/csharp/1.hazi/bin/Debug/net7.0/1.hazi.runtimeconfig.json
+/home/kristof/Documents/csharp/1.hazi/bin/Debug/net7.0/1.hazi.dll
+/home/kristof/Documents/csharp/1.hazi/bin/Debug/net7.0/1.hazi.pdb
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.GeneratedMSBuildEditorConfig.editorconfig
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.AssemblyInfoInputs.cache
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.AssemblyInfo.cs
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.csproj.CoreCompileInputs.cache
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.dll
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/refint/1.hazi.dll
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.pdb
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/1.hazi.genruntimeconfig.cache
+/home/kristof/Documents/csharp/1.hazi/obj/Debug/net7.0/ref/1.hazi.dll
